@@ -1,0 +1,125 @@
+body {
+    background-image: url(Underwater\ img.webp);
+    background-size: cover;
+    background-position: center center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+nav {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: rgba(0, 0, 0, 0.5);
+    padding: 10px;
+    border-radius: 5px;
+}
+
+.logo-header {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+#FPL {
+    width: 80px;
+    height: auto;
+    margin: 0;
+    transition: transform 0.5s ease;
+}
+
+
+#FPL:active {
+    transform: rotate(360deg);
+}
+
+nav h1 {
+    margin: 0;
+    color: white;
+    font-size: 1.5em;
+    white-space: nowrap;
+}
+
+nav ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    gap: 15px;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 5px 10px;
+    border-radius: 3px;
+    display: inline-block; 
+    transition: all 0.3s ease; 
+}
+
+
+nav ul li a:hover {
+    background-color: #555;
+    transform: translateY(-5px); }
+
+
+#sharks, #Marine {
+    background-color: rgba(0, 0, 50, 0.7);
+    color: #f0f8ff;
+    padding: 0 20px 20px 20px;
+    max-width: 1250px;
+    margin: 40px auto;
+    border-radius: 10px;
+    font-size: 1.2em;
+    line-height: 1.6;
+    box-sizing: border-box;
+    overflow: auto; 
+}
+
+
+#turtles, #Design, #Halo, #Titus {
+    float: right;           
+    width: 40%;             
+    max-width: 400px;       
+    margin-left: 20px;      
+    margin-bottom: 10px;    
+    border-radius: 5px;  
+    transition: transform 0.4s ease-in-out;   
+}
+
+
+#turtles:hover, #Design:hover, #Halo:hover, #Titus:hover {
+    transform: scale(1.05); 
+    box-shadow: 0 0 15px rgba(0, 255, 255, 0.5); 
+}
+
+h3 {
+    clear: both;        
+    padding-top: 20px;  
+    border-top: 1px solid rgba(255,255,255,0.2); 
+    margin-top: 20px;
+}
+
+
+article ul li:nth-child(odd) {
+    background-color: rgba(255, 255, 255, 0.1);
+    padding: 5px;
+    border-radius: 4px;
+}
+
+
+footer {
+    background-color: rgba(0, 0, 0, 0.8);
+    color: white;
+    text-align: center;
+    padding: 15px;
+    width: 100%;
+    
+    
+    margin-top: auto; 
+}

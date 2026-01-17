@@ -1,0 +1,177 @@
+
+body {
+    background-image: url(Underwater\ img.webp);
+    background-size: cover;
+    background-position: center center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    margin: 0;
+    font-family: Arial, sans-serif;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+nav {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: rgba(0, 0, 0, 0.5);
+    padding: 10px;
+    border-radius: 5px;
+}
+
+.logo-header {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+#FPL {
+    width: 80px;
+    height: auto;
+    margin: 0;
+    transition: transform 0.5s ease;
+}
+
+#FPL:active {
+    transform: rotate(360deg);
+}
+
+nav h1 {
+    margin: 0;
+    color: white;
+    font-size: 1.5em;
+    white-space: nowrap;
+}
+
+nav ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    gap: 15px;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 5px 10px;
+    border-radius: 3px;
+    display: inline-block;
+    transition: all 0.3s ease;
+}
+
+nav ul li a:hover {
+    background-color: #555;
+    transform: translateY(-5px);
+}
+
+ #club, #combined-box{
+    background-color: rgba(0, 0, 50, 0.7);
+    color: #f0f8ff;
+    padding: 30px 20px;
+    max-width: 1000px; 
+    width: 90%; 
+    margin: 40px auto;
+    
+    border-radius: 10px;
+    font-size: 1.2em;
+    line-height: 1.6;
+    box-sizing: border-box;
+    overflow: auto; 
+}
+
+.form-container {
+    margin-top: 20px;
+    text-align: center;
+}
+
+.signup-form input {
+    padding: 12px;
+    border-radius: 5px;
+    border: none;
+    margin: 5px;
+    width: 60%;
+    max-width: 300px;
+    font-size: 1em;
+}
+
+.signup-form button {
+    padding: 12px 20px;
+    border-radius: 5px;
+    border: none;
+    background-color: #add8e6;
+    color: #000032;
+    font-weight: bold;
+    cursor: pointer;
+    font-size: 1.1em;
+    transition: background-color 0.3s, transform 0.2s;
+    margin-top: 10px;
+}
+
+.signup-form button:hover {
+    background-color: white;
+    transform: scale(1.05);
+}
+
+#clover h2, .separator {
+    clear: both;
+    padding-top: 20px;
+    border-top: 1px solid rgba(255, 255, 255, 0.2);
+    margin-top: 20px;
+}
+
+#references {
+    list-style-type: disc;
+    padding-left: 20px;
+    color: #f0f8ff;
+    margin: 10px 0;
+}
+
+#references li:nth-child(odd) {
+    background-color: rgba(255, 255, 255, 0.1);
+    padding: 2px 5px;
+    border-radius: 4px;
+}
+
+#references li {
+    margin-bottom: 8px;
+}
+
+#references li a {
+    color: #add8e6;
+    text-decoration: none;
+    transition: color 0.3s;
+}
+
+#references li a:hover {
+    color: white;
+    text-decoration: underline;
+}
+
+.contact-section ul {
+    list-style: none;
+    padding: 0;
+}
+
+.contact-section a {
+    color: #add8e6;
+    text-decoration: none;
+}
+
+footer {
+    background-color: rgba(0, 0, 0, 0.9);
+    color: #add8e6;
+    text-align: center;
+    padding: 15px;
+    width: 100%;
+    margin-top: auto;
+    box-sizing: border-box;
+    font-size: 0.9em;
+}
+
+footer p {
+    margin: 0;
+}
